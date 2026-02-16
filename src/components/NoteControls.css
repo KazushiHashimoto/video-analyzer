@@ -1,0 +1,121 @@
+.note-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+    background: var(--surface);
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.note-controls-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.color-selector {
+    display: flex;
+    gap: 6px;
+}
+
+.color-btn {
+    position: relative;
+    width: 52px;
+    height: 44px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    background: var(--btn-dark);
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.color-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.color-btn.active {
+    background: var(--btn-color);
+    border-color: #fff;
+    box-shadow: 0 0 16px color-mix(in srgb, var(--btn-color) 50%, transparent);
+    transform: scale(1.08);
+}
+
+.shortcut-hint {
+    position: absolute;
+    bottom: 2px;
+    right: 4px;
+    font-size: 9px;
+    opacity: 0.5;
+    font-weight: 400;
+}
+
+.note-id-selector {
+    flex: 1;
+    display: flex;
+    gap: 4px;
+}
+
+.note-id-btn {
+    position: relative;
+    flex: 1;
+    padding: 10px 8px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    outline: none;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+.note-id-btn:hover {
+    background: var(--surface-3, #3a3a4a);
+}
+
+.note-id-btn.active {
+    border-color: var(--accent);
+    background: var(--accent-dim, rgba(108, 92, 231, 0.2));
+}
+
+.action-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+
+.action-btn {
+    position: relative;
+    padding: 12px 4px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-family: inherit;
+}
+
+.action-btn:hover {
+    background: var(--surface-3);
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+.action-btn:active {
+    transform: translateY(0);
+    background: var(--accent);
+    color: #fff;
+}
